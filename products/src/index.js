@@ -6,6 +6,7 @@ for (let i = 0; i < 5; i++) {
   products += `<div>${name}</div>`;
 }
 
-console.log(products);
-
-export default products;
+const productsContainer = document.getElementById('dev-products');
+if (productsContainer) {
+  productsContainer.innerHTML = products;
+}
